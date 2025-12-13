@@ -32,8 +32,10 @@ func _physics_process(delta: float) -> void:
 	update_facing_direction()
 
 func update_facing_direction():
-	if direction.x != 0:
-		sprite.flip_h = direction.x < 0
+	if direction.x > 0:
+		transform.x = Vector2(1.0, 0.0)
+	if direction.x < 0:
+		transform.x = Vector2(-1.0, 0.0)
 
 func update_animation_parameters():
-	animation_tree.set("parameters/Move/blend_position", direction.x)
+	animation_tree.set("parameters/move/blend_position", abs(direction.x))

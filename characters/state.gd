@@ -7,10 +7,12 @@ var character: CharacterBody2D
 var playback: AnimationNodeStateMachinePlayback
 var next_state: State
 
-func state_process(delta: float):
+signal interrupt_state(new_state: State)
+
+func state_process(_delta: float):
 	pass
 
-func state_input(event: InputEvent):
+func state_input(_event: InputEvent):
 	pass
 
 func on_enter():

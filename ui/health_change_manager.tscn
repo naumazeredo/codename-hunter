@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://84af22amecgb"]
+
+[ext_resource type="Script" uid="uid://bekfhsnlrwu8p" path="res://ui/health_change_manager.gd" id="1_24jy0"]
+[ext_resource type="PackedScene" uid="uid://lc5ckaysaare" path="res://ui/health_changed_label.tscn" id="2_wfl86"]
+
+[node name="HealthChangeManager" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_24jy0")
+health_changed_label = ExtResource("2_wfl86")

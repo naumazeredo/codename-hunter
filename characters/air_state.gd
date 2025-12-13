@@ -5,7 +5,7 @@ class_name AirState
 @export var landing_animation_name: String = "jump_end"
 @export var double_jump_animation_name: String = "double_jump"
 
-func state_process(delta):
+func state_process(_delta):
 	if character.is_on_floor():
 		next_state = landing_state
 
